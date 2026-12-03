@@ -1,7 +1,7 @@
-# miniworlds-Beispiel: top down geometry shooter
+# miniworlds-Beispiel: Top-down Geometry Shooter
 
 > **Automatisch erzeugt – nicht direkt bearbeiten.**
-> Änderungen gehören in [asbl/miniworlds_examples](https://github.com/asbl/miniworlds_examples/tree/e7548905f539126aaac118580ba0644eda797396/objects_first/top_down_geometry_shooter).
+> Änderungen gehören in [asbl/miniworlds_examples](https://github.com/asbl/miniworlds_examples/tree/966c57096104b1070b97e27831fb8a18648997fd/objects_first/top_down_geometry_shooter).
 
 Kopie von `objects_first/top_down_geometry_shooter` (Kategorie `objects_first`). Der Stand dieses Repositorys wird nur durch einen Tag im Quellrepo aktualisiert.
 
@@ -16,4 +16,4 @@ Bei Beispielen mit `requirements.txt` stattdessen `python3 -m pip install -r req
 
 ## Lizenz
 
-siehe LICENSE.md im Repo. Details in `LICENSE.md` sowie in mitgelieferten Lizenzdateien des Beispiels. Hinweise zu Medien: https://github.com/asbl/miniworlds_examples/blob/e7548905f539126aaac118580ba0644eda797396/ASSET_LICENSES.md
+MIT. Details in `LICENSE.md` sowie in mitgelieferten Lizenzdateien des Beispiels. Hinweise zu Medien: https://github.com/asbl/miniworlds_examples/blob/966c57096104b1070b97e27831fb8a18648997fd/ASSET_LICENSES.md
